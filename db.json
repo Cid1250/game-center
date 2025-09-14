@@ -1,0 +1,7 @@
+{
+  "games": [
+    { "id": 1, "title": "Elder Realm", "genre": "RPG", "rating": 4.8, "thumbnail": "/images/elder.jpg", "description": "Explore mystical lands and defeat ancient beasts." },
+    { "id": 2, "title": "Neon Rush", "genre": "Racing", "rating": 4.5, "thumbnail": "/images/neon.jpg", "description": "High-speed racing through neon cityscapes." },
+    { "id": 3, "title": "BattleForge", "genre": "Strategy", "rating": 4.2, "thumbnail": "/images/battle.jpg", "description": "Forge your army and conquer territories in this strategy game." }
+  ]
+}
